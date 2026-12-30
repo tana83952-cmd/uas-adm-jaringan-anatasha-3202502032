@@ -1,0 +1,22 @@
+$TTL    604800
+@       IN      SOA     ns1.anatasha.lab. admin.anatasha.lab. (
+                              5         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns1.anatasha.lab.
+@       IN      A       192.168.16.2
+ns1     IN      A       192.168.16.2
+ftp     IN      A       192.168.16.2
+mail    IN      A       192.168.16.2
+www     IN      CNAME   anatasha.lab.
+@       IN      MX 10   mail.anatasha.lab.
+@       IN      TXT     "v=spf1 mx ip4:192.168.16.2 ~all"
+_dmarc  IN      TXT     "v=DMARC1; p=none; rua=mailto:admin@anatasha.lab"
+default._domainkey IN TXT (
+    "v=DKIM1; k=rsa;"
+    "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxq8Rwr9kW+WKgXFtKVmbd1cIPuqk+dsgI37YpssHyXIewJ+zXTqZ6+wzNTivByCbFZrIgaxNR1JGBjzBWZ7JxAqU4pRP9Hr996dMroUbLK+S5XDpkSghxwFkezgblIcj6F3yy+qTNBZEk3DIeF2UC86hKEm/"
+    "/S6qncH0FnyNaKrDKlLwfqRBxUWrh1d30CjpbDLRCZGKq3wrExwAFrj8D/1QxuCSga/TLtgw2feqr81jATvoGztTLaGijmU17mj/UOgBz8laHzo24u848JPxEwc2GbbxDCLB7nkWrrBEQxurbd/1baiSF7SRbNLHV05lcOtNDTVRr2Fd/W9NdaML5QIDAQAB"
+)
